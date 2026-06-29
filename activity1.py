@@ -1,0 +1,8 @@
+tuple1=(3,'apple','orange',5,10,'nice','afternoon')
+print(tuple1)
+ituple1=(1,2,3,4,5,6,7,8,9,10,1000000)
+print(ituple1)
+print(ituple1+(31,))
+print(ituple1.count(5))
+print(ituple1[1:4])
+print(ituple1[:5])
